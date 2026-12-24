@@ -1,5 +1,42 @@
-# tiny-chess-01: a 4 KB Python chess engine
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🎮 tiny-chess-01: a 4 KB Python chess engine
+
+### Original 4 KB Python chess engine for make.fun tiny-chess-01
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=8957E5&center=true&vCenter=true&width=720&lines=Original+4+KB+Python+chess+engine+for+make.fun+tiny-chess-01;Game+%C2%B7+Python;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: Python](https://img.shields.io/badge/Stack-Python-8957e5?style=for-the-badge&logo=python&logoColor=white) ![Type: Game](https://img.shields.io/badge/Type-Game-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/tiny-chess-01?style=for-the-badge&color=8957e5)](https://github.com/yowanda/tiny-chess-01/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/tiny-chess-01?style=for-the-badge&color=8957e5)](https://github.com/yowanda/tiny-chess-01/commits)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `tiny-chess-01` |
+| **Category** | 🎮 Game |
+| **Primary stack** | Python |
+| **Visibility** | Public |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s game portfolio. The original project documentation is preserved below.
+
+</details>
+
+> [!NOTE]
+> Archived creative/agent experiment. The original entry and implementation are preserved below.
+
+---
+
+<!-- yowanda-polish:end -->
 An original chess engine in a single `main.py` of 4,054 bytes. It plays
 every game through the env at `MAKEFUN_ENV_URL` and picks its move by
 search, never by clock: a fixed 50,000-node budget per move, so a live
@@ -37,3 +74,13 @@ the Python standard library and reads no other file.
 ## License
 
 MIT. See LICENSE.
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
